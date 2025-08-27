@@ -1,0 +1,11 @@
+C:\Users\HP\Desktop\Visual 1 2025\Calculadora basica\Calculadora basica\bin\Debug\Calculadora basica.exe.config
+C:\Users\HP\Desktop\Visual 1 2025\Calculadora basica\Calculadora basica\bin\Debug\Calculadora basica.exe
+C:\Users\HP\Desktop\Visual 1 2025\Calculadora basica\Calculadora basica\bin\Debug\Calculadora basica.pdb
+C:\Users\HP\Desktop\Visual 1 2025\Calculadora basica\Calculadora basica\obj\Debug\Calculadora basica.csproj.AssemblyReference.cache
+C:\Users\HP\Desktop\Visual 1 2025\Calculadora basica\Calculadora basica\obj\Debug\Calculadora_basica.Form1.resources
+C:\Users\HP\Desktop\Visual 1 2025\Calculadora basica\Calculadora basica\obj\Debug\Calculadora_basica.Properties.Resources.resources
+C:\Users\HP\Desktop\Visual 1 2025\Calculadora basica\Calculadora basica\obj\Debug\Calculadora basica.csproj.GenerateResource.cache
+C:\Users\HP\Desktop\Visual 1 2025\Calculadora basica\Calculadora basica\obj\Debug\Calculadora basica.csproj.CoreCompileInputs.cache
+C:\Users\HP\Desktop\Visual 1 2025\Calculadora basica\Calculadora basica\obj\Debug\Calculadora basica.exe
+C:\Users\HP\Desktop\Visual 1 2025\Calculadora basica\Calculadora basica\obj\Debug\Calculadora basica.pdb
+C:\Users\HP\Desktop\Visual 1 2025\Calculadora basica\Calculadora basica\obj\Debug\Calculadora basica.exe.config
